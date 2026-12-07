@@ -1,0 +1,38 @@
+﻿================================================================================
+Bag: E1-1
+Path: C:\Users\paris\safe-ros-guard\data\raw\E1-1
+Duration: 75.58 seconds
+Total messages: 7120
+
+Topic                               Message type                                Count
+-------------------------------------------------------------------------------------
+/imu                                sensor_msgs/msg/Imu                             0
+/rosout                             rcl_interfaces/msg/Log                         10
+/xtion/rgb/image_raw                sensor_msgs/msg/Image                           0
+/mobile_base_controller/cmd_vel     geometry_msgs/msg/Twist                      1501
+/mobile_base_controller/odom        nav_msgs/msg/Odometry                         908
+/sonar_base                         sensor_msgs/msg/Range                        1606
+/xtion/depth/image_raw              sensor_msgs/msg/Image                           3
+/scan                               sensor_msgs/msg/LaserScan                     484
+/tf                                 tf2_msgs/msg/TFMessage                       2607
+/tf_static                          tf2_msgs/msg/TFMessage                          1
+================================================================================
+Bag: E1-2
+Path: C:\Users\paris\safe-ros-guard\data\raw\E1-2
+Duration: 40.16 seconds
+Total messages: 10355
+
+Topic                               Message type                                Count
+-------------------------------------------------------------------------------------
+/imu                                sensor_msgs/msg/Imu                             0
+/rosout                             rcl_interfaces/msg/Log                         11
+/xtion/rgb/image_raw                sensor_msgs/msg/Image                           0
+/mobile_base_controller/cmd_vel     geometry_msgs/msg/Twist                      6630
+/mobile_base_controller/odom        nav_msgs/msg/Odometry                        1130
+/sonar_base                         sensor_msgs/msg/Range                         932
+/xtion/depth/image_raw              sensor_msgs/msg/Image                           0
+/scan                               sensor_msgs/msg/LaserScan                     208
+/tf                                 tf2_msgs/msg/TFMessage                       1443
+/tf_static                          tf2_msgs/msg/TFMessage                          1
+================================================================================
+Done.

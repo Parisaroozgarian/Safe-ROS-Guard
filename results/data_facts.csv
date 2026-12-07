@@ -1,0 +1,3 @@
+bag,messages,first_msg_s,last_msg_s,span_s,mean_rate_per_s,zero_msgs,zero_pct,gap_min_ms,gap_median_ms,gap_mean_ms,gap_p95_ms,gap_p99_ms,gap_max_ms,gaps_under_1ms,gaps_under_1ms_pct,win100_mean,win100_median,win100_p95,win100_p99,win100_max,win100_empty,peak_rate_from_100ms_per_s,win1s_max
+E1-1,1501,0.015,75.584,75.569,19.86,242,16.12,0.039,4.797,50.379,100.757,310.49,1691.654,101,6.73,1.99,1.0,9.0,17.0,24,132,240,78
+E1-2,6630,0.031,40.16,40.129,165.22,6205,93.59,0.013,1.931,6.054,3.702,100.196,3349.382,677,10.21,16.49,1.0,51.0,60.97000000000003,96,74,960,491

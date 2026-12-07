@@ -1,0 +1,25 @@
+config,window_ms,sender,benign_max,threshold,tuned_on
+D1n_W100,100,ALL,26,32,S0_tune (normal driving only)
+D1e_W100,100,ALL,43,52,S0_tune + S2_tune + S3_tune (includes e-stop and NAV bursts)
+D2_W100,100,TELEOP,26,32,"tune scenarios, this sender only"
+D2_W100,100,NAV,6,8,"tune scenarios, this sender only"
+D2_W100,100,ESTOP,21,26,"tune scenarios, this sender only"
+D2_W100,100,UNKNOWN,26,32,same as D1n (unknown senders are not expected at all)
+D1n_W250,250,ALL,40,48,S0_tune (normal driving only)
+D1e_W250,250,ALL,90,108,S0_tune + S2_tune + S3_tune (includes e-stop and NAV bursts)
+D2_W250,250,TELEOP,40,48,"tune scenarios, this sender only"
+D2_W250,250,NAV,13,16,"tune scenarios, this sender only"
+D2_W250,250,ESTOP,50,60,"tune scenarios, this sender only"
+D2_W250,250,UNKNOWN,40,48,same as D1n (unknown senders are not expected at all)
+D1n_W500,500,ALL,50,60,S0_tune (normal driving only)
+D1e_W500,500,ALL,147,177,S0_tune + S2_tune + S3_tune (includes e-stop and NAV bursts)
+D2_W500,500,TELEOP,50,60,"tune scenarios, this sender only"
+D2_W500,500,NAV,25,30,"tune scenarios, this sender only"
+D2_W500,500,ESTOP,100,120,"tune scenarios, this sender only"
+D2_W500,500,UNKNOWN,50,60,same as D1n (unknown senders are not expected at all)
+D1n_W1000,1000,ALL,90,108,S0_tune (normal driving only)
+D1e_W1000,1000,ALL,266,320,S0_tune + S2_tune + S3_tune (includes e-stop and NAV bursts)
+D2_W1000,1000,TELEOP,90,108,"tune scenarios, this sender only"
+D2_W1000,1000,NAV,50,60,"tune scenarios, this sender only"
+D2_W1000,1000,ESTOP,200,240,"tune scenarios, this sender only"
+D2_W1000,1000,UNKNOWN,90,108,same as D1n (unknown senders are not expected at all)
