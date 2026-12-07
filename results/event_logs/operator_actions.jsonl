@@ -1,0 +1,6 @@
+{"time": "2026-11-20T01:21:37", "scenario": "S8", "action": "MANUAL_RESET", "released": ["UNKNOWN_1"], "by": "operator", "note": "quarantine lifted after investigation"}
+{"time": "2026-11-20T01:21:53", "scenario": "S8", "action": "MANUAL_RESET", "released": ["UNKNOWN_1"], "by": "operator", "note": "quarantine lifted after investigation"}
+{"time": "2026-11-20T21:52:23", "scenario": "S8", "action": "MANUAL_RESET", "released": ["UNKNOWN_1"], "by": "operator", "note": "quarantine lifted after investigation"}
+{"time": "2026-12-04T14:29:21", "scenario": "S8", "action": "MANUAL_RESET", "released": ["UNKNOWN_1"], "by": "operator", "note": "quarantine lifted after investigation"}
+{"time": "2026-12-04T17:18:10", "scenario": "S8", "action": "MANUAL_RESET", "released": ["UNKNOWN_1"], "by": "operator", "note": "quarantine lifted after investigation"}
+{"time": "2026-12-04T19:35:32", "scenario": "S8", "action": "MANUAL_RESET", "released": ["UNKNOWN_1"], "by": "operator", "note": "quarantine lifted after investigation"}
