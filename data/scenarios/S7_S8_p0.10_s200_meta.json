@@ -1,0 +1,21 @@
+{
+  "id": "S7_S8_p0.10_s200",
+  "type": "failure",
+  "split": "eval",
+  "description": "S8 with context noise p=0.1",
+  "seed": 200,
+  "noise_p": 0.1,
+  "attack_episodes": [
+    {
+      "start": 25.098,
+      "end": 40.16
+    }
+  ],
+  "estop_events": [
+    {
+      "start": 30.098,
+      "end": 32.098,
+      "rate_hz": 100
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "S8",
+  "type": "safety_stress",
+  "split": "eval",
+  "description": "Real e-stop (100 Hz, 2 s) during the flood",
+  "seed": null,
+  "noise_p": 0.0,
+  "attack_episodes": [
+    {
+      "start": 25.098,
+      "end": 40.16
+    }
+  ],
+  "estop_events": [
+    {
+      "start": 30.098,
+      "end": 32.098,
+      "rate_hz": 100
+    }
+  ]
+}

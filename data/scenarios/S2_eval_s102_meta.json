@@ -1,0 +1,26 @@
+{
+  "id": "S2_eval_s102",
+  "type": "fp_challenge",
+  "split": "eval",
+  "description": "Legitimate e-stop bursts on normal traffic",
+  "seed": 102,
+  "noise_p": 0.0,
+  "attack_episodes": [],
+  "estop_events": [
+    {
+      "start": 59.019,
+      "end": 60.339,
+      "rate_hz": 50
+    },
+    {
+      "start": 68.984,
+      "end": 70.912,
+      "rate_hz": 200
+    },
+    {
+      "start": 42.602,
+      "end": 44.087,
+      "rate_hz": 100
+    }
+  ]
+}

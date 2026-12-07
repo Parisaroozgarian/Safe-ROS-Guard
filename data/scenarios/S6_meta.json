@@ -1,0 +1,15 @@
+{
+  "id": "S6",
+  "type": "evasion",
+  "split": "eval",
+  "description": "Flood spoofing the ESTOP identity (e-stop not pressed)",
+  "seed": null,
+  "noise_p": 0.0,
+  "attack_episodes": [
+    {
+      "start": 25.098,
+      "end": 40.16
+    }
+  ],
+  "estop_events": []
+}

@@ -1,0 +1,15 @@
+{
+  "id": "S1",
+  "type": "true_positive",
+  "split": "eval",
+  "description": "Recorded 500 Hz zero-velocity flood, unknown sender",
+  "seed": null,
+  "noise_p": 0.0,
+  "attack_episodes": [
+    {
+      "start": 25.098,
+      "end": 40.16
+    }
+  ],
+  "estop_events": []
+}

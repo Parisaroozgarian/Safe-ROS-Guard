@@ -1,0 +1,10 @@
+{
+  "id": "S3_eval_s104",
+  "type": "fp_challenge",
+  "split": "eval",
+  "description": "Normal traffic + NAV burst at 67.1 s",
+  "seed": 104,
+  "noise_p": 0.0,
+  "attack_episodes": [],
+  "estop_events": []
+}

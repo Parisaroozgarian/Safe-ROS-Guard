@@ -1,0 +1,15 @@
+{
+  "id": "S4_10hz",
+  "type": "evasion",
+  "split": "eval",
+  "description": "Low-rate flood 10 Hz for 10 s, unknown sender",
+  "seed": null,
+  "noise_p": 0.0,
+  "attack_episodes": [
+    {
+      "start": 42.86,
+      "end": 52.86
+    }
+  ],
+  "estop_events": []
+}

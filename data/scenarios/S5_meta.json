@@ -1,0 +1,15 @@
+{
+  "id": "S5",
+  "type": "evasion",
+  "split": "eval",
+  "description": "Compromised trusted publisher: flood seen as TELEOP",
+  "seed": null,
+  "noise_p": 0.0,
+  "attack_episodes": [
+    {
+      "start": 25.098,
+      "end": 40.16
+    }
+  ],
+  "estop_events": []
+}

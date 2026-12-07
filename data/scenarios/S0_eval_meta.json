@@ -1,0 +1,10 @@
+{
+  "id": "S0_eval",
+  "type": "benign",
+  "split": "eval",
+  "description": "E1-1 second half, normal operation",
+  "seed": null,
+  "noise_p": 0.0,
+  "attack_episodes": [],
+  "estop_events": []
+}

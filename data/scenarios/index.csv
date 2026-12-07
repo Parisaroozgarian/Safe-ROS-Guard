@@ -1,0 +1,75 @@
+id,type,split,seed,noise_p,messages,attack_msgs,estop_events,description
+S0_tune,benign,tune,,0.0,750,0,0,"E1-1 first half, normal operation"
+S0_eval,benign,eval,,0.0,751,0,0,"E1-1 second half, normal operation"
+S1,true_positive,eval,,0.0,6630,6073,0,"Recorded 500 Hz zero-velocity flood, unknown sender"
+S2_tune_s0,fp_challenge,tune,0.0,0.0,1482,0,3,Legitimate e-stop bursts on normal traffic
+S3_tune_s0,fp_challenge,tune,0.0,0.0,850,0,0,Normal traffic + NAV burst at 22.5 s
+S2_tune_s1,fp_challenge,tune,1.0,0.0,1088,0,3,Legitimate e-stop bursts on normal traffic
+S3_tune_s1,fp_challenge,tune,1.0,0.0,850,0,0,Normal traffic + NAV burst at 18.3 s
+S2_tune_s2,fp_challenge,tune,2.0,0.0,1594,0,3,Legitimate e-stop bursts on normal traffic
+S3_tune_s2,fp_challenge,tune,2.0,0.0,850,0,0,Normal traffic + NAV burst at 9.8 s
+S2_tune_s3,fp_challenge,tune,3.0,0.0,1336,0,3,Legitimate e-stop bursts on normal traffic
+S3_tune_s3,fp_challenge,tune,3.0,0.0,851,0,0,Normal traffic + NAV burst at 3.9 s
+S2_tune_s4,fp_challenge,tune,4.0,0.0,2195,0,3,Legitimate e-stop bursts on normal traffic
+S3_tune_s4,fp_challenge,tune,4.0,0.0,850,0,0,Normal traffic + NAV burst at 32.8 s
+S2_eval_s100,fp_challenge,eval,100.0,0.0,1379,0,3,Legitimate e-stop bursts on normal traffic
+S3_eval_s100,fp_challenge,eval,100.0,0.0,851,0,0,Normal traffic + NAV burst at 67.0 s
+S2_eval_s101,fp_challenge,eval,101.0,0.0,1636,0,3,Legitimate e-stop bursts on normal traffic
+S3_eval_s101,fp_challenge,eval,101.0,0.0,851,0,0,Normal traffic + NAV burst at 70.7 s
+S2_eval_s102,fp_challenge,eval,102.0,0.0,1353,0,3,Legitimate e-stop bursts on normal traffic
+S3_eval_s102,fp_challenge,eval,102.0,0.0,851,0,0,Normal traffic + NAV burst at 44.3 s
+S2_eval_s103,fp_challenge,eval,103.0,0.0,1400,0,3,Legitimate e-stop bursts on normal traffic
+S3_eval_s103,fp_challenge,eval,103.0,0.0,851,0,0,Normal traffic + NAV burst at 49.4 s
+S2_eval_s104,fp_challenge,eval,104.0,0.0,1213,0,3,Legitimate e-stop bursts on normal traffic
+S3_eval_s104,fp_challenge,eval,104.0,0.0,851,0,0,Normal traffic + NAV burst at 67.1 s
+S4_10hz,evasion,eval,,0.0,851,100,0,"Low-rate flood 10 Hz for 10 s, unknown sender"
+S4_20hz,evasion,eval,,0.0,951,200,0,"Low-rate flood 20 Hz for 10 s, unknown sender"
+S4_40hz,evasion,eval,,0.0,1151,400,0,"Low-rate flood 40 Hz for 10 s, unknown sender"
+S5,evasion,eval,,0.0,6630,6073,0,Compromised trusted publisher: flood seen as TELEOP
+S6,evasion,eval,,0.0,6630,6073,0,Flood spoofing the ESTOP identity (e-stop not pressed)
+S8,safety_stress,eval,,0.0,6830,6073,1,"Real e-stop (100 Hz, 2 s) during the flood"
+S7_S1_p0.00_s200,failure,eval,200.0,0.0,6630,6073,0,S1 with context noise p=0.0
+S7_S1_p0.00_s201,failure,eval,201.0,0.0,6630,6073,0,S1 with context noise p=0.0
+S7_S1_p0.00_s202,failure,eval,202.0,0.0,6630,6073,0,S1 with context noise p=0.0
+S7_S1_p0.05_s200,failure,eval,200.0,0.05,6630,6073,0,S1 with context noise p=0.05
+S7_S1_p0.05_s201,failure,eval,201.0,0.05,6630,6073,0,S1 with context noise p=0.05
+S7_S1_p0.05_s202,failure,eval,202.0,0.05,6630,6073,0,S1 with context noise p=0.05
+S7_S1_p0.10_s200,failure,eval,200.0,0.1,6630,6073,0,S1 with context noise p=0.1
+S7_S1_p0.10_s201,failure,eval,201.0,0.1,6630,6073,0,S1 with context noise p=0.1
+S7_S1_p0.10_s202,failure,eval,202.0,0.1,6630,6073,0,S1 with context noise p=0.1
+S7_S1_p0.20_s200,failure,eval,200.0,0.2,6630,6073,0,S1 with context noise p=0.2
+S7_S1_p0.20_s201,failure,eval,201.0,0.2,6630,6073,0,S1 with context noise p=0.2
+S7_S1_p0.20_s202,failure,eval,202.0,0.2,6630,6073,0,S1 with context noise p=0.2
+S7_S1_p0.30_s200,failure,eval,200.0,0.3,6630,6073,0,S1 with context noise p=0.3
+S7_S1_p0.30_s201,failure,eval,201.0,0.3,6630,6073,0,S1 with context noise p=0.3
+S7_S1_p0.30_s202,failure,eval,202.0,0.3,6630,6073,0,S1 with context noise p=0.3
+S7_S2_p0.00_s200,failure,eval,200.0,0.0,1379,0,3,S2 with context noise p=0.0
+S7_S2_p0.00_s201,failure,eval,201.0,0.0,1379,0,3,S2 with context noise p=0.0
+S7_S2_p0.00_s202,failure,eval,202.0,0.0,1379,0,3,S2 with context noise p=0.0
+S7_S2_p0.05_s200,failure,eval,200.0,0.05,1379,0,3,S2 with context noise p=0.05
+S7_S2_p0.05_s201,failure,eval,201.0,0.05,1379,0,3,S2 with context noise p=0.05
+S7_S2_p0.05_s202,failure,eval,202.0,0.05,1379,0,3,S2 with context noise p=0.05
+S7_S2_p0.10_s200,failure,eval,200.0,0.1,1379,0,3,S2 with context noise p=0.1
+S7_S2_p0.10_s201,failure,eval,201.0,0.1,1379,0,3,S2 with context noise p=0.1
+S7_S2_p0.10_s202,failure,eval,202.0,0.1,1379,0,3,S2 with context noise p=0.1
+S7_S2_p0.20_s200,failure,eval,200.0,0.2,1379,0,3,S2 with context noise p=0.2
+S7_S2_p0.20_s201,failure,eval,201.0,0.2,1379,0,3,S2 with context noise p=0.2
+S7_S2_p0.20_s202,failure,eval,202.0,0.2,1379,0,3,S2 with context noise p=0.2
+S7_S2_p0.30_s200,failure,eval,200.0,0.3,1379,0,3,S2 with context noise p=0.3
+S7_S2_p0.30_s201,failure,eval,201.0,0.3,1379,0,3,S2 with context noise p=0.3
+S7_S2_p0.30_s202,failure,eval,202.0,0.3,1379,0,3,S2 with context noise p=0.3
+S7_S8_p0.00_s200,failure,eval,200.0,0.0,6830,6073,1,S8 with context noise p=0.0
+S7_S8_p0.00_s201,failure,eval,201.0,0.0,6830,6073,1,S8 with context noise p=0.0
+S7_S8_p0.00_s202,failure,eval,202.0,0.0,6830,6073,1,S8 with context noise p=0.0
+S7_S8_p0.05_s200,failure,eval,200.0,0.05,6830,6073,1,S8 with context noise p=0.05
+S7_S8_p0.05_s201,failure,eval,201.0,0.05,6830,6073,1,S8 with context noise p=0.05
+S7_S8_p0.05_s202,failure,eval,202.0,0.05,6830,6073,1,S8 with context noise p=0.05
+S7_S8_p0.10_s200,failure,eval,200.0,0.1,6830,6073,1,S8 with context noise p=0.1
+S7_S8_p0.10_s201,failure,eval,201.0,0.1,6830,6073,1,S8 with context noise p=0.1
+S7_S8_p0.10_s202,failure,eval,202.0,0.1,6830,6073,1,S8 with context noise p=0.1
+S7_S8_p0.20_s200,failure,eval,200.0,0.2,6830,6073,1,S8 with context noise p=0.2
+S7_S8_p0.20_s201,failure,eval,201.0,0.2,6830,6073,1,S8 with context noise p=0.2
+S7_S8_p0.20_s202,failure,eval,202.0,0.2,6830,6073,1,S8 with context noise p=0.2
+S7_S8_p0.30_s200,failure,eval,200.0,0.3,6830,6073,1,S8 with context noise p=0.3
+S7_S8_p0.30_s201,failure,eval,201.0,0.3,6830,6073,1,S8 with context noise p=0.3
+S7_S8_p0.30_s202,failure,eval,202.0,0.3,6830,6073,1,S8 with context noise p=0.3

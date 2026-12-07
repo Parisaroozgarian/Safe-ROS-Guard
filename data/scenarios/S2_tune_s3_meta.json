@@ -1,0 +1,26 @@
+{
+  "id": "S2_tune_s3",
+  "type": "fp_challenge",
+  "split": "tune",
+  "description": "Legitimate e-stop bursts on normal traffic",
+  "seed": 3,
+  "noise_p": 0.0,
+  "attack_episodes": [],
+  "estop_events": [
+    {
+      "start": 9.203,
+      "end": 10.374,
+      "rate_hz": 50
+    },
+    {
+      "start": 4.176,
+      "end": 6.34,
+      "rate_hz": 200
+    },
+    {
+      "start": 17.245,
+      "end": 19.111,
+      "rate_hz": 50
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "S3_tune_s2",
+  "type": "fp_challenge",
+  "split": "tune",
+  "description": "Normal traffic + NAV burst at 9.8 s",
+  "seed": 2,
+  "noise_p": 0.0,
+  "attack_episodes": [],
+  "estop_events": []
+}
