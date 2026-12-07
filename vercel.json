@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "",
+  "outputDirectory": "plots",
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/safe_ros_guard_demo.html"
+    }
+  ]
+}
